@@ -10,7 +10,7 @@ jobs:
   smoke-tests:
     runs-on: windows-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Parse PowerShell, validate WPF XAML and test CIDR logic
         shell: powershell
         run: .\tests\Smoke.Tests.ps1
