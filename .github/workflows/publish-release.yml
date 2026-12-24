@@ -15,7 +15,7 @@ jobs:
     runs-on: windows-latest
     steps:
       - name: Checkout final release source
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Run Windows PowerShell smoke tests
         shell: powershell
